@@ -1,0 +1,19 @@
+UNITID,university_city,year,off_campus_pct,source_file,source_location,notes
+110422,San Luis Obispo,2021,62.0,CalPolySLO_CDS_2021-2022_Final_4.pdf,page 17,
+110538,Chico,2021,98.0,ChicoState_2021-2022.pdf,page 20,
+110635,Berkeley,2021,74.0,uc_berkeley_cds_2021-22.csv,F1,
+110714,Santa Cruz,2021,51.0,UC_Santa_Cruz_common-data-set-2021-22.pdf,page 16,
+110422,San Luis Obispo,2022,60.0,CalPolySLO_CDS_2022-2023.pdf,page 18,
+110538,Chico,2022,98.0,ChicoState_2022-2023.pdf,page 25,
+110635,Berkeley,2022,73.0,uc_berkeley_cds_2022-23_july25 - F. student life.csv,F1,
+110714,Santa Cruz,2022,48.7,UC_Santa_Cruz_common-data-set-2022-23.pdf,page 16,
+110422,San Luis Obispo,2023,60.0,CalPolySLO_CDS_2023-2024_final.pdf,page 28,F1 table says Fall 2022 despite 2023-2024 report heading; confirm reporting year with institution.
+110538,Chico,2023,98.0,ChicoState_2023-2024.pdf,page 24,
+110635,Berkeley,2023,73.0,UCBerkeley_CDS_2324_may - CDS-F.csv,F1,
+110644,Davis,2023,67.0,CDS_2023_2024_UCD.pdf,page 30,
+110714,Santa Cruz,2023,48.7,UC_Santa_Cruz_common-data-set-2023-24.pdf,page 16,
+110422,San Luis Obispo,2024,60.99,CalPolySLO_CDS-2024-2025_final.pdf,page 28,
+110538,Chico,2024,98.0,ChicoState_cds-2025.pdf,page 24,
+110635,Berkeley,2024,72.0,UCBerkeley_2024-2025-CDS - CDS-F.csv,F113,
+110644,Davis,2024,70.0,CDS_2023_2024_UCD_final_10242024(1).pdf,page 16,Filename starts CDS_2023_2024 but the PDF heading is Common Data Set 2024-2025.
+110714,Santa Cruz,2024,51.5,UC_Santa_Cruz_common-data-set-2024-25.pdf,page 26,

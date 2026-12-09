@@ -1,0 +1,14 @@
+RECONSTRUCTED FROM VERIFIED USER TERMINAL OUTPUT (not original raw downloads):
+
+- datasets/2020/ACSDT5Y2020.B25003-RECONSTRUCTED-SUBSET.csv
+- datasets/2021/ACSDT5Y2021.B25003-RECONSTRUCTED-SUBSET.csv
+- datasets/2022/ACSDT5Y2022.B25003-RECONSTRUCTED-SUBSET.csv
+  These contain ONLY the renter-occupied counts for five cities and placeholder blank Total/Owner rows. They are sufficient to rerun the project's extraction but NOT equivalent to complete ACS files.
+- datasets/2021/HD2021.zip and EF2021A.zip
+- datasets/2022/HD2022.zip and EF2022A.zip
+- datasets/2023/HD2023.zip and EF2023A.zip
+  These contain ONLY the five target university IDs, their names/cities, and verified total undergraduate counts; not the complete IPEDS data.
+- college_town_cleaned_historical.csv is re-generated using these documented values and the actual 2024 and 2023 ACS archive.
+- student_demand_ratio.py is the previously generated script with encoding fallback added, as debugged in conversation.
+
+The 2024 IPEDS ZIP archives, source Zillow CSV, 2023 ACS CSV, university CDS files, and previously generated Colab notebooks were copied directly from available previous attachments.
