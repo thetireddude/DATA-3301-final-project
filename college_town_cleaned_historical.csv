@@ -1,19 +1,38 @@
 UNITID,university,city,undergraduate_enrollment,year,off_campus_pct,renter_occupied_units,census_year
-110635,University of California-Berkeley,Berkeley,31814,2021,74.0,26204.0,2020
-110635,University of California-Berkeley,Berkeley,32479,2022,73.0,25106.0,2021
-110635,University of California-Berkeley,Berkeley,33078,2023,73.0,25974.0,2022
-110635,University of California-Berkeley,Berkeley,33070,2024,72.0,26500.0,2023
-110538,California State University-Chico,Chico,14462,2021,98.0,20539.0,2020
-110538,California State University-Chico,Chico,12981,2022,98.0,23321.0,2021
-110538,California State University-Chico,Chico,13160,2023,98.0,23156.0,2022
-110538,California State University-Chico,Chico,13792,2024,98.0,23344.0,2023
-110644,University of California-Davis,Davis,31797,2023,67.0,14887.0,2022
-110644,University of California-Davis,Davis,32273,2024,70.0,14661.0,2023
-110422,California Polytechnic State University-San Luis Obispo,San Luis Obispo,21128,2021,62.0,11266.0,2020
-110422,California Polytechnic State University-San Luis Obispo,San Luis Obispo,21026,2022,60.0,11508.0,2021
-110422,California Polytechnic State University-San Luis Obispo,San Luis Obispo,21559,2023,60.0,11934.0,2022
-110422,California Polytechnic State University-San Luis Obispo,San Luis Obispo,22033,2024,60.99,12212.0,2023
-110714,University of California-Santa Cruz,Santa Cruz,17864,2021,51.0,12158.0,2020
-110714,University of California-Santa Cruz,Santa Cruz,17502,2022,48.7,11937.0,2021
-110714,University of California-Santa Cruz,Santa Cruz,17812,2023,48.7,11437.0,2022
-110714,University of California-Santa Cruz,Santa Cruz,17940,2024,51.5,11331.0,2023
+110635,University of California-Berkeley,Berkeley,31814,2021,74.0,26204,2020
+110635,University of California-Berkeley,Berkeley,32479,2022,73.0,25106,2021
+110635,University of California-Berkeley,Berkeley,33078,2023,73.0,25974,2022
+110635,University of California-Berkeley,Berkeley,33070,2024,72.0,26500,2023
+110538,California State University-Chico,Chico,14462,2021,98.0,20539,2020
+110538,California State University-Chico,Chico,12981,2022,98.0,23321,2021
+110538,California State University-Chico,Chico,13160,2023,98.0,23156,2022
+110538,California State University-Chico,Chico,13792,2024,98.0,23344,2023
+110644,University of California-Davis,Davis,31797,2023,67.0,14887,2022
+110644,University of California-Davis,Davis,32273,2024,70.0,14661,2023
+110653,University of California-Irvine,Irvine,29449,2021,58.0,52949,2020
+110653,University of California-Irvine,Irvine,28662,2022,56.0,59499,2021
+110653,University of California-Irvine,Irvine,29503,2023,52.0,62014,2022
+110653,University of California-Irvine,Irvine,30204,2024,53.0,62906,2023
+110583,California State University-Long Beach,Long Beach,33897,2021,91.7,99470,2020
+110583,California State University-Long Beach,Long Beach,32931,2022,90.55,101066,2021
+110583,California State University-Long Beach,Long Beach,34243,2023,91.2,101007,2022
+110583,California State University-Long Beach,Long Beach,36082,2024,80.1,101315,2023
+445188,University of California-Merced,Merced,8321,2021,54.0,15293,2020
+445188,University of California-Merced,Merced,8343,2022,51.0,15488,2021
+445188,University of California-Merced,Merced,8372,2023,51.0,15367,2022
+445188,University of California-Merced,Merced,8372,2024,48.0,15273,2023
+110617,California State University-Sacramento,Sacramento,29451,2021,90.9,94124,2020
+110617,California State University-Sacramento,Sacramento,28268,2023,88.5,96882,2022
+110617,California State University-Sacramento,Sacramento,28820,2024,89.0,96750,2023
+110680,University of California-San Diego,San Diego,33343,2021,63.0,268694,2020
+110680,University of California-San Diego,San Diego,33096,2022,61.0,266453,2021
+110680,University of California-San Diego,San Diego,33792,2023,59.0,270152,2022
+110680,University of California-San Diego,San Diego,34955,2024,52.0,273751,2023
+110422,California Polytechnic State University-San Luis Obispo,San Luis Obispo,21128,2021,62.0,11266,2020
+110422,California Polytechnic State University-San Luis Obispo,San Luis Obispo,21026,2022,60.0,11508,2021
+110422,California Polytechnic State University-San Luis Obispo,San Luis Obispo,21559,2023,60.0,11934,2022
+110422,California Polytechnic State University-San Luis Obispo,San Luis Obispo,22033,2024,60.99,12212,2023
+110714,University of California-Santa Cruz,Santa Cruz,17864,2021,51.0,12158,2020
+110714,University of California-Santa Cruz,Santa Cruz,17502,2022,48.7,11937,2021
+110714,University of California-Santa Cruz,Santa Cruz,17812,2023,48.7,11437,2022
+110714,University of California-Santa Cruz,Santa Cruz,17940,2024,51.5,11331,2023

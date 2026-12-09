@@ -7,13 +7,18 @@ zillow = pd.read_csv(zillow_file, low_memory=False)
 
 print('Original Zillow shape:', zillow.shape)
 
-# Keep only the five California college towns in our project
+# Keep only the ten California college towns in our project
 cities = [
     'San Luis Obispo',
     'Davis',
     'Chico',
     'Santa Cruz',
-    'Berkeley'
+    'Berkeley',
+    'Irvine',
+    'San Diego',
+    'Merced',
+    'Sacramento',
+    'Long Beach'
 ]
 
 zillow = zillow[
@@ -22,7 +27,7 @@ zillow = zillow[
 ].copy()
 
 # Check that there is exactly one record for each college town
-assert len(zillow) == len(cities), 'Expected exactly five California college towns.'
+assert len(zillow) == len(cities), 'Expected exactly ten California college towns.'
 assert set(zillow['RegionName']) == set(cities), 'Some college towns are missing.'
 assert zillow['RegionName'].is_unique, 'Duplicate city records found.'
 
@@ -67,8 +72,8 @@ annual_rent['next_year_rent'] = annual_rent.groupby('city')['rent'].shift(-1)
 # Drop 2025 predictor rows because we do not have complete 2026 target rents
 annual_rent = annual_rent.dropna(subset=['rent', 'next_year_rent']).copy()
 
-# Verify that the output has five cities x four predictor years = 20 rows
-assert len(annual_rent) == 20, f'Expected 20 city-year observations, got {len(annual_rent)}.'
+# Verify that the output has ten cities x four predictor years = 40 rows
+assert len(annual_rent) == len(cities) * 4, f'Expected {len(cities) * 4} city-year observations, got {len(annual_rent)}.'
 assert not annual_rent.duplicated(['city', 'year']).any(), 'Duplicate city-year records found.'
 assert set(annual_rent['year']) == {2021, 2022, 2023, 2024}
 

@@ -8,8 +8,9 @@ from pathlib import Path
 data_folder = Path("datasets")
 years = range(2021, 2025)  # 2021, 2022, 2023, 2024
 
-# IPEDS university identifiers for our five college towns
-college_ids = [110422, 110644, 110538, 110714, 110635]
+# IPEDS university identifiers for our ten college towns
+college_ids = [110422, 110644, 110538, 110714, 110635,
+               110653, 110680, 445188, 110617, 110583]
 
 
 # IPEDS downloads vary in character encoding between years.
@@ -76,9 +77,11 @@ for year in years:
         columns={"INSTNM": "university", "CITY": "city"}
     )
     college_year["city"] = college_year["city"].str.strip()
+    # UCSD is in La Jolla, a neighborhood of San Diego.
+    college_year.loc[college_year["UNITID"] == 110680, "city"] = "San Diego"
     college_year["year"] = year
 
-    # check that we found all five universities in this year's files
+    # check that we found all ten universities in this year's files
     assert len(college_year) == len(college_ids), (
         f"Expected {len(college_ids)} universities for {year}; "
         f"found {len(college_year)}."
@@ -107,7 +110,7 @@ assert housing["off_campus_pct"].between(0, 100).all(), (
 )
 
 # match housing percentages using BOTH university ID and year
-# a left merge preserves missing data (UC Davis 2021 and 2022)
+# a left merge preserves missing data (UC Davis 2021 and 2022; Sacramento 2022)
 college_data = college_data.merge(
     housing,
     on=["UNITID", "year"],
@@ -184,7 +187,7 @@ for year in years:
         errors="coerce"
     )
 
-    # keep only the five towns and label both years clearly
+    # keep only the ten towns and label both years clearly
     rentals_year = rentals_year[
         rentals_year["city"].isin(college_data["city"])
     ].copy()
@@ -233,6 +236,9 @@ print(college_data[required_columns].isna().sum())
 print("Rows before dropping missing values:", len(college_data))
 
 # missing CDS percentages are excluded; we do NOT guess or fill them with zero
+print("Excluded rows:")
+print(college_data.loc[college_data[required_columns].isna().any(axis=1), ["city", "year"]])
+assert college_data["renter_occupied_units"].notna().all(), "Missing Census estimates"
 college_data = college_data.dropna(subset=required_columns).copy()
 assert (college_data["renter_occupied_units"] > 0).all(), (
     "Renter-occupied unit counts must be positive."
